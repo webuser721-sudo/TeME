@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "id": "41f85a15-c392-4b8d-8f7b-b216d634d034"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/Hacked000_57062785-ecb2de17-e455-430d-b50f-47804dc9bdec.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
